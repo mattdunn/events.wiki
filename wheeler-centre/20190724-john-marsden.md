@@ -15,11 +15,11 @@ Joined in conversation by 15-year-old student Sumeya Yussuf, and hosted by schoo
 ## Notes
 
 - What lead to write
- - youngsters not having firsthand experiences anymore
- - the way children are treated in school system
- - phyically violent andemotionally disturbed teachers
+  - youngsters not having firsthand experiences anymore
+  - the way children are treated in school system
+  - phyically violent andemotionally disturbed teachers
 - intention to cover so many topics in book?
- - bullying in school
+  - bullying in school
  - wanted to unpack concepts rather than depend on 
  - adults are bullies e.g. polticians in question time
  - vilify children
