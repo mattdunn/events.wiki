@@ -17,60 +17,61 @@ Joined in conversation by 15-year-old student Sumeya Yussuf, and hosted by schoo
 - What lead to write
   - youngsters not having firsthand experiences anymore
   - the way children are treated in school system
-  - phyically violent andemotionally disturbed teachers
-- intention to cover so many topics in book?
-  - bullying in school
- - wanted to unpack concepts rather than depend on 
- - adults are bullies e.g. polticians in question time
- - vilify children
-- healthy environmnt for children 
-- what do adukts not understand about being a teenager?
- - weird mixture of child and adult
- - adults forget hardships
- - no chance to speak or share opinions
- - adults underestimate
-- difficult time to be growing up right now?
- - climate change
-  - teenagers recognise critical nature
-- mental health problems
- - no discernable role for teenagers; up to 10 years in stage
- - protect them in bubble from dangers and fears
- - then expect to handle adult life
- - comms enables being aware of more
-- whats good about being an adult?
- - career to enjoy
-- adults giving adults bad rep
- - same for teachers
-- the truth about teenagers
- - unfair stereotype
- - result of fear of loss of control
- - important for teenagers to challenge adults 
-- parenting advice
- - overregulation of child; too much focus
- - intrusion in lives
- - less of extended family
- - cult-like existence
- - no contact with neighbours
- - dont love children; in love
- - parents abdicate adult role
-- what will parents at your progressive schools think?
- - mix of positive and negative responses
- - request for child to not be in same class as other disruptive child
-  - happens everywhere
-  - common advice is to ignore; but need to learn to deal with
-- child as property of the parent
- - deny knowledge
- - as pernicious as women as property of men
-- a plea for literature
- - access to wisdom
- - only focus on knowledge, not both
-- teachers at johns schools
- - look for those who have shown sense of adventue and spirit
-- we should not despair
- - more empathatic teenagers; liberal-mindedness
- - rapid pace of change in society
-- schools required to be hub
- - schools required to ensure children to year 6 can swim
- - mandatory reportying to DHS 
+  - physically violent and emotionally disturbed teachers
+- Intention to cover so many topics in book?
+  - e.g. bullying in school
+  - wanted to unpack concepts rather than depend on popular tropes
+  - adults are bullies e.g. politicians in question time
+  - teenagers commonly vilified
+  - encourage a healthy environment for children 
+- What do adults not understand about being a teenager?
+  - weird mixture of child and adult
+  - adults forget hardships
+  - no chance to speak or share opinions
+  - adults underestimate
+- Difficult time to be growing up right now?
+  - climate change
+    - teenagers recognise critical nature
+- Mental health problems
+  - no discernable role for teenagers; up to 10 years in stage
+  - protect them in bubble from dangers and fears
+  - then expect to handle adult life
+  - comms enables being aware of more
+- Whats good about being an adult?
+  - career to enjoy
+- Adults giving adults bad rep
+  - same for teachers
+- The truth about teenagers
+  - unfair stereotype
+  - result of fear of loss of control by parents
+  - important for teenagers to challenge adults 
+- Parenting advice
+  - overregulation of child; too much focus
+  - intrusion in lives of children
+  - less of extended family
+  - cult-like existence
+  - no contact with neighbours
+  - dont love children; in love
+  - parents abdicate adult role
+- What will parents at your progressive schools think?
+  - mix of positive and negative responses
+  - request for child to not be in same class as other disruptive child
+    - happens everywhere
+    - common advice is to ignore; but need to learn to deal with
+- Child as property of the parent
+  - deny knowledge
+  - as pernicious as women as property of men
+- A plea for literature
+  - access to wisdom
+  - lead to only focus on knowledge, not both knowledge and wisdon as it should be
+- Teachers at johns schools
+  - look for those who have shown sense of adventue and spirit
+- We should not despair
+  - more empathatic teenagers; liberal-mindedness
+  - rapid pace of change in society for the better
+- Schools required to take on many more responsibilities
+  - schools required to ensure children to year 6 can swim
+  - mandatory reporting to DHS of issues
+  - impacts on health of teachers
  
  
