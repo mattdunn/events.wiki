@@ -1,6 +1,6 @@
 # YOW! Melbourne 2017
 
-[Program](http://melbourne.yowconference.com.au/program/)
+[Program](https://yowconference.com/melbourne/2017/)
 
 ## Thursday 30th November
 
