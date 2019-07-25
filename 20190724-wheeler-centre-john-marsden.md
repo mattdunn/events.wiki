@@ -51,7 +51,7 @@ Joined in conversation by 15-year-old student Sumeya Yussuf, and hosted by schoo
   - less of extended family
   - cult-like existence
   - no contact with neighbours
-  - dont love children; in love
+  - don't love children; in love
   - parents abdicate adult role
 - What will parents at your progressive schools think?
   - mix of positive and negative responses
@@ -63,11 +63,11 @@ Joined in conversation by 15-year-old student Sumeya Yussuf, and hosted by schoo
   - as pernicious as women as property of men
 - A plea for literature
   - access to wisdom
-  - lead to only focus on knowledge, not both knowledge and wisdon as it should be
-- Teachers at johns schools
-  - look for those who have shown sense of adventue and spirit
+  - lead to only focus on knowledge, not both knowledge and wisdom as it should be
+- Teachers at Johns schools
+  - look for those who have shown sense of adventure and spirit
 - We should not despair
-  - more empathatic teenagers; liberal-mindedness
+  - more empathetic teenagers; liberal-mindedness
   - rapid pace of change in society for the better
 - Schools required to take on many more responsibilities
   - schools required to ensure children to year 6 can swim
