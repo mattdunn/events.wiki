@@ -25,7 +25,7 @@ Join us for a wide-ranging spotlight on foreign affairs, encompassing trade, all
   - US plays a benign role in the world
 - Boris
   - A guest at Lowy 
-    - 2017 Lowy Lecture
+    - [2017 Lowy Lecture](https://www.youtube.com/watch?v=jKGlj7DhPbc)
       - "Unconscious Les Patterson"
       - Made case for Brexit
     - 2012 as Mayor of London
