@@ -45,4 +45,12 @@ For this conversation, he’ll be joined by Sydney journalist Neil Chenoweth, wh
   - Conflict as journalists needed to inform people whom stories were about before they were published
 - Did journalists feel safe?
   - Some have been killed; unsure of direct link
+  - Bastian hasn't received threats
+- How to protect anonymous sources?
+  - Whistleblower laws
+  - When acting in public interest
+  - Stopped contact with informer a few weeks before publishing
+  - Deleted messenger info
+  - Destroyed physical devices
+ 
   
