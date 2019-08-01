@@ -14,4 +14,35 @@ For this conversation, he’ll be joined by Sydney journalist Neil Chenoweth, wh
 
 ## Notes
 
-- 
+- Why was Bastian chosen?
+  - Doesn't know
+  - Started as an encrypted chat with anonymous informer
+  - Informer had approached large media organisations but not interested
+  - One of the founders of the law firm was german; hint as to why Bastian was chosen
+- What was process of establishing info was real?
+  - Cross-checked business details
+  - Wanted to share scoop with other media organisations
+  - Selected most notable stories
+    - Deutche Bank
+  - Took a year to examine 
+    - 1.5TB of data
+    - 18K EUR for computer to process
+  - Research process
+    - Made data readable and searchable
+      - Contained images etc
+      - OCR
+    - Knew of previous cases and looked for same evidence in their data
+      - Found it
+  - Australian Tax Office launched investigation
+- Example international cases
+  - Icelandic PM
+  - The Pope
+- Australian cases
+  - Malcolm Turnbull
+- Relationship with informer
+  - Unhappy about extended timeframe for investigation
+  - Kept providing more data
+  - Conflict as journalists needed to inform people whom stories were about before they were published
+- Did journalists feel safe?
+  - Some have been killed; unsure of direct link
+  
